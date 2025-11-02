@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  drilling-ai-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: drilling_ai_app
+    ports:
+      - "7148:7148"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:7148
+      - HTTP_PORTS=
+      - HTTPS_PORTS=
+    restart: unless-stopped
+    networks:
+      - drilling-network
+
+networks:
+  drilling-network:
+    driver: bridge
+

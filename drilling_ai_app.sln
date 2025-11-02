@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "drilling_ai_app", "drilling_ai_app\drilling_ai_app.csproj", "{219D2442-ECFB-4BF4-82A1-AF19A09D3A07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{219D2442-ECFB-4BF4-82A1-AF19A09D3A07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{219D2442-ECFB-4BF4-82A1-AF19A09D3A07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{219D2442-ECFB-4BF4-82A1-AF19A09D3A07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{219D2442-ECFB-4BF4-82A1-AF19A09D3A07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7D452C8-470C-4B84-A483-2859EE9CD80B}
+	EndGlobalSection
+EndGlobal
